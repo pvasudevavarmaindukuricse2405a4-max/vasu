@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registration Form</h1>
+        <form action="">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" >
+            <br><br>
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" >
+            <br><br>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" >
+            <br><br>
+            <label for="father">Father's Name</label>
+            <input type="text" id="father" name="father" >
+            <br><br>
+            <label for="mother">Mother's Name</label>
+            <input type="text" id="mother" name="mother" >
+            <br><br>
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" >
+            <br><br>
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender" >
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+            <br><br>
+            <h2>Education Details</h2>
+            <table border="2" color="black">
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year of Passing</th>
+                    <th>Percentage</th>
+                </tr>
+                <tr>
+                    <td><input type="text" name="qualification1" ></td>
+                    <td><input type="text" name="institution1" ></td>
+                    <td><input type="number" name="year1" ></td>
+                    <td><input type="number" name="percentage1" ></td>
+                </tr>
+                <tr>
+                    <td><input type="text" name="qualification2"></td>
+                    <td><input type="text" name="institution2"></td>
+                    <td><input type="number" name="year2"></td>
+                    <td><input type="number" name="percentage2"></td>
+                </tr>
+            </table>
+            <br><br>
+            <label for="photo">Passport Size Photo</label>
+            <input type="file" id="photo" name="photo" accept="image/*
+            " >
+            <br><br>
+            <label for="signature">Signature</label>
+            <input type="file" id="signature" name="signature" accept="image/*" >
+            <br><br>
+            <button type="submit" onclick="return validateForm()">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+    <script src="form.js"></script>
+</body>
+
+</html>
+
+
+<!-- // first name, last name, father's name, mother's name, date of birth, gender, emducation deatails tabular form
+// passport size photo, signature, submit, reset buttons -->
