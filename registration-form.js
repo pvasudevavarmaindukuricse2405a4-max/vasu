@@ -10,7 +10,7 @@ function validateForm() {
 
     if (firstname === "" || lastname === "" || fathername === "" || mothername === "" || !gender || dob === "" || email === "") {
         alert("Please fill in all required fields.");
-        // return false;
+        
     }
 
     var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
